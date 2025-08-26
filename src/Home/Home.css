@@ -100,3 +100,55 @@ body {
 .btn:hover {
   background: #3730a3;
 }
+/* Small Phones (portrait) */
+@media (max-width: 320px) {
+  body {
+    font-size: 12px;
+    padding: 5px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 5px;
+  }
+  .hero-image img{
+    flex-direction: column-reverse;
+  }
+}
+
+/* Standard Phones */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr; /* one project per row */
+  }
+}
+
+/* Large Phones / Small Tablets */
+@media (max-width: 600px) {
+  body {
+    font-size: 15px;
+  }
+
+  .about, .contact {
+    padding: 15px;
+    text-align: center;
+  }
+  .hero{
+     flex-direction: column-reverse;
+  }
+}
