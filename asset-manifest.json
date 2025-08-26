@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/static/css/main.81bf06b4.css",
-    "main.js": "/static/js/main.b4c8916b.js",
-    "static/js/453.4773ad0a.chunk.js": "/static/js/453.4773ad0a.chunk.js",
-    "static/media/inban imgg.jpg": "/static/media/inban imgg.2330e7a980d6d6c25581.jpg",
-    "static/media/img2.jpg": "/static/media/img2.40c6c182133281458c5b.jpg",
-    "static/media/CV Resume inban.pdf": "/static/media/CV Resume inban.d642ab7aad0def61839f.pdf",
-    "index.html": "/index.html",
-    "main.81bf06b4.css.map": "/static/css/main.81bf06b4.css.map",
-    "main.b4c8916b.js.map": "/static/js/main.b4c8916b.js.map",
-    "453.4773ad0a.chunk.js.map": "/static/js/453.4773ad0a.chunk.js.map"
+    "main.css": "/Inban-Portfolio/static/css/main.81bf06b4.css",
+    "main.js": "/Inban-Portfolio/static/js/main.0a8c53c8.js",
+    "static/js/453.4773ad0a.chunk.js": "/Inban-Portfolio/static/js/453.4773ad0a.chunk.js",
+    "static/media/inban imgg.jpg": "/Inban-Portfolio/static/media/inban imgg.2330e7a980d6d6c25581.jpg",
+    "static/media/img2.jpg": "/Inban-Portfolio/static/media/img2.40c6c182133281458c5b.jpg",
+    "static/media/CV Resume inban.pdf": "/Inban-Portfolio/static/media/CV Resume inban.d642ab7aad0def61839f.pdf",
+    "index.html": "/Inban-Portfolio/index.html",
+    "main.81bf06b4.css.map": "/Inban-Portfolio/static/css/main.81bf06b4.css.map",
+    "main.0a8c53c8.js.map": "/Inban-Portfolio/static/js/main.0a8c53c8.js.map",
+    "453.4773ad0a.chunk.js.map": "/Inban-Portfolio/static/js/453.4773ad0a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.81bf06b4.css",
-    "static/js/main.b4c8916b.js"
+    "static/js/main.0a8c53c8.js"
   ]
 }
